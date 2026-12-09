@@ -1,0 +1,25 @@
+name: jigsaw_puzzle_solver
+description: Find where a jigsaw piece belongs from a photo of the box cover or the solved puzzle.
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ">=3.6.0 <4.0.0"
+  flutter: ">=3.27.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  image_picker: ^1.1.2
+  opencv_dart: ^1.4.1
+  path: ^1.9.0
+  path_provider: ^2.1.4
+  uuid: ^4.4.2
+
+dev_dependencies:
+  flutter_lints: ^4.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
